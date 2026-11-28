@@ -2,4 +2,4 @@ file1
 dev
 dsld
 dsld
-ch
+local dev
